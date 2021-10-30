@@ -1,7 +1,9 @@
 透過以下的教學可以了解如何運用github來當網頁伺服器建立簡易短網址網頁
 
+# 開始前
 建議先了解關於github page及json的基本使用，可參考[https://pages.github.com/](https://pages.github.com/)、[https://developer.mozilla.org/zh-TW/docs/Learn/JavaScript/Objects/JSON](https://developer.mozilla.org/zh-TW/docs/Learn/JavaScript/Objects/JSON)
 
+# 開始製作
 1. 到sk5short-one github主頁，點Use this template按鈕
 2. 選取你的帳號或組織(Owner)
 3. 輸入repo name(將可能影響縮短後的連結名稱)
@@ -42,4 +44,4 @@ let book = {
 - 前往 `{步驟11取得的網址}?r=hcsc`，將會轉址到`https://hcsc-25th.github.io/`
 - 前往 `{步驟11取得的網址}?r=youtube`，將會轉址到`https://www.youtube.com/`
 
-## 完成啦
+完成啦
