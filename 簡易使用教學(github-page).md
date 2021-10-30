@@ -38,8 +38,8 @@ let book = {
   'youtube' : 'https://www.youtube.com/'
 }
 ```
-前往 `{步驟11取得的網址}?r=test`，將會轉址到`https://www.sk5s.cyou/`
-前往 `{步驟11取得的網址}?r=hcsc`，將會轉址到`https://hcsc-25th.github.io/`
-前往 `{步驟11取得的網址}?r=youtube`，將會轉址到`https://www.youtube.com/`
+- 前往 `{步驟11取得的網址}?r=test`，將會轉址到`https://www.sk5s.cyou/`
+- 前往 `{步驟11取得的網址}?r=hcsc`，將會轉址到`https://hcsc-25th.github.io/`
+- 前往 `{步驟11取得的網址}?r=youtube`，將會轉址到`https://www.youtube.com/`
 
 ## 完成啦
