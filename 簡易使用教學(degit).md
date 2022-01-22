@@ -1,12 +1,10 @@
 透過以下的教學可以了解如何運用degit來建立基礎檔案
 
-開始前
----
+# 開始前
 
 建議先了解關於json及Node.js的基本使用，可參考[https://developer.mozilla.org/zh-TW/docs/Learn/JavaScript/Objects/JSON](https://developer.mozilla.org/zh-TW/docs/Learn/JavaScript/Objects/JSON)、[https://nodejs.org/en/](https://nodejs.org/en/)。
 
-開始製作
----
+# 開始製作
 1. 安裝Node.js，可從[https://nodejs.org/en/](https://nodejs.org/en/)下載，或用nvm安裝。
 2. 打開命令提示字元(或cygwin、bash、powershell)可以透過指令來執行指令的程式。
 3. 輸入 `npm -v` 後按Enter，如顯示出版本號則可以確認npm已安裝。
