@@ -34,4 +34,7 @@ let book = {
 - 前往 `{能訪問index.html的網址}?r=test`，將會轉址到`https://sk5s.cyou/`
 - 前往 `{能訪問index.html的網址}?r=hcsc`，將會轉址到`https://hcsc-25th.github.io/`
 - 前往 `{能訪問index.html的網址}?r=youtube`，將會轉址到`https://www.youtube.com/`
+
+10. 將index.html上傳到網路伺服器上面(README等檔案可以不用上傳)
+
 完成啦
